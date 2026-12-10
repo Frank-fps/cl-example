@@ -1,0 +1,50 @@
+/* whole page: dark navy background, soft text, centered column */
+body {
+  background-color: #0f1b2d;
+  color: #e8e2d0;
+  font-family: Georgia, "Times New Roman", serif;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  line-height: 1.8;
+}
+
+/* your "Hello, Everyone!" heading */
+h1 {
+  text-align: center;
+  font-size: 1.4rem;
+  color: #8fa8c8;
+  letter-spacing: 2px;
+}
+
+/* poem title in gold */
+h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #d4af37;
+  margin-bottom: 0;
+}
+
+/* "Walt Whitman" line under the title */
+.author {
+  text-align: center;
+  font-style: italic;
+  color: #8fa8c8;
+  margin-top: 5px;
+  margin-bottom: 40px;
+}
+
+/* each verse in its own card with a gold left edge */
+.stanza {
+  background-color: #16263d;
+  border-left: 4px solid #d4af37;
+  padding: 20px 25px;
+  margin-bottom: 30px;
+  border-radius: 6px;
+}
+
+/* gentle lift when you hover over a verse */
+.stanza:hover {
+  background-color: #1d3150;
+  transition: background-color 0.3s;
+}
